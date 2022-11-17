@@ -5,7 +5,7 @@ Welcome to the S3R wiki!
 This file collects all normal-video (regular-video) training features of the UCF-Crime dataset, where we use the features from [this work](https://github.com/tianyu0207/RTFM). And the format of this file is a python dictionary with the contents of\
 ```python
 {'feature':\
-    {<video_name>: video_feature },\
+    {<video_name>: video_feature},\
     {...},\
 }\
 ```
