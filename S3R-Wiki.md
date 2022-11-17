@@ -27,7 +27,7 @@ Steps:\
  III. Sample $32$ snippets for each normal-video feature, where the dimension of each sampled feature is $(T'=32, N, C)$\
  IV.  Transpose the sampled feature from $(T', N, C)$ to $(N, T', C)$\
  V.   Put all sampled features into a dictionary\
- VI.  Save this dictionary with the filename of ucf-crime_regular_features-2048dim.training.pickle using the python pickle library.\
+ VI.  Save this dictionary with the filename of ucf-crime_regular_features-2048dim.training.pickle using the python pickle library.
 
 Example:
 ```python
