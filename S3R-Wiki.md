@@ -22,12 +22,12 @@ C: channels
 ```
 
 Steps:\
- I. Download UCF-Crime features from this [work](https://github.com/tianyu0207/RTFM)\
- II. Collect all normal-video features, where the dimension of each feature is $(T, N, C)$\
- III. Sample $32$ snippets for each normal-video feature, where the dimension of each sampled features is $(T'=32, N, C)$\
- IV. Transpose the sampled feature from $(T', N, C)$ to $(N, T', C)$\
- V. Put all sampled features into a dictionary\
- VI. Save this dictionary with the filename of ucf-crime_regular_features-2048dim.training.pickle using the python pickle library.\
+ I.   Download UCF-Crime features from this [work](https://github.com/tianyu0207/RTFM)\
+ II.  Collect all normal-video features, where the dimension of each feature is $(T, N, C)$\
+ III. Sample $32$ snippets for each normal-video feature, where the dimension of each sampled feature is $(T'=32, N, C)$\
+ IV.  Transpose the sampled feature from $(T', N, C)$ to $(N, T', C)$\
+ V.   Put all sampled features into a dictionary\
+ VI.  Save this dictionary with the filename of ucf-crime_regular_features-2048dim.training.pickle using the python pickle library.\
 
 Example:
 ```python
