@@ -18,7 +18,7 @@ Notation:
 T: number of original snippets
 T': number of sampled snippets, we set T' to be 32
 N: number of croppings
-C: channels
+C: number of channels
 ```
 
 Steps:\
